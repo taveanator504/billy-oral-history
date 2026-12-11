@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Billy Fitzpatrick: An Oral History (1993)</title>
+    <link>https://github.com/taveanator504/billy-oral-history</link>
+    <atom:link href="https://raw.githubusercontent.com/taveanator504/billy-oral-history/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <itunes:author>Billy Fitzpatrick with Vaughan Fitzpatrick</itunes:author>
+    <itunes:owner><itunes:name>Tave Fitzpatrick</itunes:name></itunes:owner>
+    <itunes:type>serial</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <description>Billy Fitzpatrick (born 1908, New Orleans), age 85, tells his life story to his son Vaughan across eight recorded sittings in the summer of 1993: a New Orleans boyhood, Tulane in the Depression, a merchant ship around the world in 1933, Navy carriers in the Pacific, a Pulitzer Prize, the Wall Street Journal, the Norfolk Ledger-Star, and family. Restored from Vaughan&#x27;s microcassettes in 2026. Private family podcast.</description>
+    <itunes:summary>Billy Fitzpatrick (born 1908, New Orleans), age 85, tells his life story to his son Vaughan across eight recorded sittings in the summer of 1993: a New Orleans boyhood, Tulane in the Depression, a merchant ship around the world in 1933, Navy carriers in the Pacific, a Pulitzer Prize, the Wall Street Journal, the Norfolk Ledger-Star, and family. Restored from Vaughan&#x27;s microcassettes in 2026. Private family podcast.</itunes:summary>
+    <image><url>https://raw.githubusercontent.com/taveanator504/billy-oral-history/main/cover.jpg</url><title>Billy Fitzpatrick: An Oral History (1993)</title><link>https://github.com/taveanator504/billy-oral-history</link></image>
+    <itunes:image href="https://raw.githubusercontent.com/taveanator504/billy-oral-history/main/cover.jpg"/>
+    <itunes:category text="Society &amp; Culture"><itunes:category text="Personal Journals"/></itunes:category>
+    <item>
+      <title>Session 1: Monday, June 21, 1993</title>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Session 1 of 8, recorded Monday, June 21, 1993 at Eastover.
+
+Chapters:
+0:00 Birth on Robert Street, May 23, 1908
+1:57 Birth, Names, and the Fitzpatrick Origins
+8:50 Great-Grandparents Come Over from Ireland
+19:46 Grandparents, the Plantation, and the Civil War
+24:59 Aunts, Grandmother, and Sister Clara
+35:37 The House on Robert Street
+41:12 A Child&#x27;s Routine: Meals, Ice, and Church
+55:47 Playing in the Neighborhood
+1:06:00 Summers in Wisconsin: The Illinois Central and the Lake
+1:26:05 Early Schooling
+1:31:57 Boarding at St. Stanislaus
+1:47:58 Newman, the History Prize, and Back to St. Stan&#x27;s
+2:03:55 High School Fraternities: The OBDs</description>
+      <content:encoded><![CDATA[Session 1 of 8, recorded Monday, June 21, 1993 at Eastover.<br/><br/>Chapters:<br/>0:00 Birth on Robert Street, May 23, 1908<br/>1:57 Birth, Names, and the Fitzpatrick Origins<br/>8:50 Great-Grandparents Come Over from Ireland<br/>19:46 Grandparents, the Plantation, and the Civil War<br/>24:59 Aunts, Grandmother, and Sister Clara<br/>35:37 The House on Robert Street<br/>41:12 A Child's Routine: Meals, Ice, and Church<br/>55:47 Playing in the Neighborhood<br/>1:06:00 Summers in Wisconsin: The Illinois Central and the Lake<br/>1:26:05 Early Schooling<br/>1:31:57 Boarding at St. Stanislaus<br/>1:47:58 Newman, the History Prize, and Back to St. Stan's<br/>2:03:55 High School Fraternities: The OBDs]]></content:encoded>
+      <enclosure url="https://raw.githubusercontent.com/taveanator504/billy-oral-history/main/session-1.mp3" length="65065717" type="audio/mpeg"/>
+      <guid isPermaLink="false">billy-oral-history-1993-session-1</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>8133</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Session 2: Tuesday, June 22, 1993</title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Session 2 of 8, recorded Tuesday, June 22, 1993 at Eastover.
+
+Chapters:
+0:00 Catching the Freight Train
+2:35 Prohibition Stories
+13:04 The Family Automobile and Pocket Money
+19:40 Mardi Gras, Christmas, and Holidays
+29:27 Mother&#x27;s Interests and Politics
+32:36 Father vs. Behrman: New Orleans Politics
+45:54 Father&#x27;s Real Estate Venture and the Crash
+1:01:23 Father: Faith, Tulane, Books, and Society
+1:12:04 Fire Commissioner, Mayor McShane, and the 1921 Constitution</description>
+      <content:encoded><![CDATA[Session 2 of 8, recorded Tuesday, June 22, 1993 at Eastover.<br/><br/>Chapters:<br/>0:00 Catching the Freight Train<br/>2:35 Prohibition Stories<br/>13:04 The Family Automobile and Pocket Money<br/>19:40 Mardi Gras, Christmas, and Holidays<br/>29:27 Mother's Interests and Politics<br/>32:36 Father vs. Behrman: New Orleans Politics<br/>45:54 Father's Real Estate Venture and the Crash<br/>1:01:23 Father: Faith, Tulane, Books, and Society<br/>1:12:04 Fire Commissioner, Mayor McShane, and the 1921 Constitution]]></content:encoded>
+      <enclosure url="https://raw.githubusercontent.com/taveanator504/billy-oral-history/main/session-2.mp3" length="41977474" type="audio/mpeg"/>
+      <guid isPermaLink="false">billy-oral-history-1993-session-2</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>5247</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Session 3: Wednesday, June 23, 1993</title>
+      <itunes:episode>3</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Session 3 of 8, recorded Wednesday, June 23, 1993 at Eastover.
+
+Chapters:
+0:00 Teenage Years: Shyness and Illness on the Gulf Coast
+7:08 Three Freshman Years and Schoolwork
+12:33 The Soniat House Crowd
+15:57 Sports, Writing, and the History Prize
+25:16 Dating in High School
+37:01 Learning to Drive; the Move After Father&#x27;s Death
+41:08 Mother&#x27;s Cooking
+45:04 Funerals, Sister Clara, and Her Beaus
+1:00:35 The Nookie Gang
+1:06:59 Goals, a Demanding Father, and Adventures
+1:16:33 Getting Into Tulane and Joining the Betas
+1:35:37 Tulane Friends, the Depression, Hunting and Fishing
+1:52:09 Leaving Tulane: First Stint at the Item</description>
+      <content:encoded><![CDATA[Session 3 of 8, recorded Wednesday, June 23, 1993 at Eastover.<br/><br/>Chapters:<br/>0:00 Teenage Years: Shyness and Illness on the Gulf Coast<br/>7:08 Three Freshman Years and Schoolwork<br/>12:33 The Soniat House Crowd<br/>15:57 Sports, Writing, and the History Prize<br/>25:16 Dating in High School<br/>37:01 Learning to Drive; the Move After Father's Death<br/>41:08 Mother's Cooking<br/>45:04 Funerals, Sister Clara, and Her Beaus<br/>1:00:35 The Nookie Gang<br/>1:06:59 Goals, a Demanding Father, and Adventures<br/>1:16:33 Getting Into Tulane and Joining the Betas<br/>1:35:37 Tulane Friends, the Depression, Hunting and Fishing<br/>1:52:09 Leaving Tulane: First Stint at the Item]]></content:encoded>
+      <enclosure url="https://raw.githubusercontent.com/taveanator504/billy-oral-history/main/session-3.mp3" length="61881483" type="audio/mpeg"/>
+      <guid isPermaLink="false">billy-oral-history-1993-session-3</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>7735</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Session 4: Thursday, June 24, 1993</title>
+      <itunes:episode>4</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Session 4 of 8, recorded Thursday, June 24, 1993 at Eastover.
+
+Chapters:
+0:00 Working the Docks
+10:20 Joining the Union and Shipping Out
+16:24 Life Aboard Ship: The Panama Canal and Watches
+32:50 Honolulu and Hong Kong
+55:05 The Philippines and Java
+1:15:50 Singapore, Penang, and the Sultan&#x27;s House
+1:26:14 Suez, Cairo, and Home to New Orleans, 1933</description>
+      <content:encoded><![CDATA[Session 4 of 8, recorded Thursday, June 24, 1993 at Eastover.<br/><br/>Chapters:<br/>0:00 Working the Docks<br/>10:20 Joining the Union and Shipping Out<br/>16:24 Life Aboard Ship: The Panama Canal and Watches<br/>32:50 Honolulu and Hong Kong<br/>55:05 The Philippines and Java<br/>1:15:50 Singapore, Penang, and the Sultan's House<br/>1:26:14 Suez, Cairo, and Home to New Orleans, 1933]]></content:encoded>
+      <enclosure url="https://raw.githubusercontent.com/taveanator504/billy-oral-history/main/session-4.mp3" length="46305321" type="audio/mpeg"/>
+      <guid isPermaLink="false">billy-oral-history-1993-session-4</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>5788</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Session 5: Friday, June 25, 1993</title>
+      <itunes:episode>5</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Session 5 of 8, recorded Friday, June 25, 1993 at Eastover.
+
+Chapters:
+0:00 Back to Newspaper Work: The Item, 1934
+15:40 Joining the Navy; Pearl Harbor
+30:35 Quonset Point and Orders to the Pacific
+39:49 Aboard the Carriers: Gilberts, Tarawa, and Beyond
+1:15:42 Duties on Three Carriers; Return Trips to Hawaii
+1:32:04 War Stories and Censorship</description>
+      <content:encoded><![CDATA[Session 5 of 8, recorded Friday, June 25, 1993 at Eastover.<br/><br/>Chapters:<br/>0:00 Back to Newspaper Work: The Item, 1934<br/>15:40 Joining the Navy; Pearl Harbor<br/>30:35 Quonset Point and Orders to the Pacific<br/>39:49 Aboard the Carriers: Gilberts, Tarawa, and Beyond<br/>1:15:42 Duties on Three Carriers; Return Trips to Hawaii<br/>1:32:04 War Stories and Censorship]]></content:encoded>
+      <enclosure url="https://raw.githubusercontent.com/taveanator504/billy-oral-history/main/session-5.mp3" length="46033220" type="audio/mpeg"/>
+      <guid isPermaLink="false">billy-oral-history-1993-session-5</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>5754</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Session 6: Saturday, June 26, 1993</title>
+      <itunes:episode>6</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Session 6 of 8, recorded Saturday, June 26, 1993 at Eastover.
+
+Chapters:
+0:00 Louisiana Characters: Seymour Weiss
+24:17 The Perezes and Covering the Legislature
+44:25 Bathtub Joe, Maestri, and the Machine
+53:08 The Dixiecrats and the States&#x27; Rights Column</description>
+      <content:encoded><![CDATA[Session 6 of 8, recorded Saturday, June 26, 1993 at Eastover.<br/><br/>Chapters:<br/>0:00 Louisiana Characters: Seymour Weiss<br/>24:17 The Perezes and Covering the Legislature<br/>44:25 Bathtub Joe, Maestri, and the Machine<br/>53:08 The Dixiecrats and the States' Rights Column]]></content:encoded>
+      <enclosure url="https://raw.githubusercontent.com/taveanator504/billy-oral-history/main/session-6.mp3" length="28521269" type="audio/mpeg"/>
+      <guid isPermaLink="false">billy-oral-history-1993-session-6</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>3565</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Session 7: August 7, 1993</title>
+      <itunes:episode>7</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Session 7 of 8, recorded August 7, 1993 at The greenhouse.
+
+Chapters:
+0:00 At the Greenhouse: German Stories
+14:39 Editor After the War; the Robert Dunn Affair
+27:08 Chep Morrison and New Orleans Politics
+40:50 Hale Boggs, Gaspar Gulotta, and Others
+52:10 Building the States and the Pulitzer Prize
+1:17:12 The Move to the Wall Street Journal
+1:47:03 Daily Life at the Journal; New York Friends
+1:57:56 The Ledger-Star: Moving to Norfolk</description>
+      <content:encoded><![CDATA[Session 7 of 8, recorded August 7, 1993 at The greenhouse.<br/><br/>Chapters:<br/>0:00 At the Greenhouse: German Stories<br/>14:39 Editor After the War; the Robert Dunn Affair<br/>27:08 Chep Morrison and New Orleans Politics<br/>40:50 Hale Boggs, Gaspar Gulotta, and Others<br/>52:10 Building the States and the Pulitzer Prize<br/>1:17:12 The Move to the Wall Street Journal<br/>1:47:03 Daily Life at the Journal; New York Friends<br/>1:57:56 The Ledger-Star: Moving to Norfolk]]></content:encoded>
+      <enclosure url="https://raw.githubusercontent.com/taveanator504/billy-oral-history/main/session-7.mp3" length="61649313" type="audio/mpeg"/>
+      <guid isPermaLink="false">billy-oral-history-1993-session-7</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>7706</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Session 8: 1993</title>
+      <itunes:episode>8</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Session 8 of 8, recorded 1993.
+
+Chapters:
+0:00 Editor of the Ledger-Star
+25:35 The Paper and Politics in Norfolk
+39:24 Landmark Communications: Executive Editor
+55:32 Meeting Mom, Courtship, and the Wedding
+1:08:08 The Boys: Whitfield, Peter, and Jimmy
+1:28:36 Health, Astrology, and Homes: Eastover and Norfolk
+1:45:10 Favorites: Songs, Colors, Books, and Poems
+1:53:16 Clubs, Hunting and Fishing, and Prizes
+2:06:30 Family Heirlooms, Superstitions, and Advice</description>
+      <content:encoded><![CDATA[Session 8 of 8, recorded 1993.<br/><br/>Chapters:<br/>0:00 Editor of the Ledger-Star<br/>25:35 The Paper and Politics in Norfolk<br/>39:24 Landmark Communications: Executive Editor<br/>55:32 Meeting Mom, Courtship, and the Wedding<br/>1:08:08 The Boys: Whitfield, Peter, and Jimmy<br/>1:28:36 Health, Astrology, and Homes: Eastover and Norfolk<br/>1:45:10 Favorites: Songs, Colors, Books, and Poems<br/>1:53:16 Clubs, Hunting and Fishing, and Prizes<br/>2:06:30 Family Heirlooms, Superstitions, and Advice]]></content:encoded>
+      <enclosure url="https://raw.githubusercontent.com/taveanator504/billy-oral-history/main/session-8.mp3" length="65925450" type="audio/mpeg"/>
+      <guid isPermaLink="false">billy-oral-history-1993-session-8</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>8240</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
