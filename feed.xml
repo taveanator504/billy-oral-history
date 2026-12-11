@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Billy Fitzpatrick: An Oral History (1993)</title>
@@ -38,7 +38,7 @@ Chapters:
 2:02:45 High School Fraternities: The OBDs</description>
       <content:encoded><![CDATA[Session 1 of 8, recorded Monday, June 21, 1993 at Eastover.<br/><br/>Chapters:<br/>0:00 Birth on Robert Street, May 23, 1908<br/>0:47 Birth, Names, and the Fitzpatrick Origins<br/>7:40 Great-Grandparents Come Over from Ireland<br/>18:36 Grandparents, the Plantation, and the Civil War<br/>23:49 Aunts, Grandmother, and Sister Clara<br/>34:27 The House on Robert Street<br/>40:02 A Child's Routine: Meals, Ice, and Church<br/>54:37 Playing in the Neighborhood<br/>1:04:50 Summers in Wisconsin: The Illinois Central and the Lake<br/>1:24:55 Early Schooling<br/>1:30:47 Boarding at St. Stanislaus<br/>1:46:48 Newman, the History Prize, and Back to St. Stan's<br/>2:02:45 High School Fraternities: The OBDs]]></content:encoded>
       <enclosure url="https://raw.githubusercontent.com/taveanator504/billy-oral-history/main/session-1.mp3" length="64507114" type="audio/mpeg"/>
-      <guid isPermaLink="false">billy-oral-history-1993-session-1</guid>
+      <guid isPermaLink="false">billy-oral-history-1993-session-1-v2</guid>
       <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
       <itunes:duration>8063</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
