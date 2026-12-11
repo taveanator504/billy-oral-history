@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Billy Fitzpatrick — An Oral History (1993)</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+  :root { --bg:#1c1a18; --card:#26231f; --ink:#efe7d8; --dim:#a89f90; --gold:#d6a85a; }
+  * { box-sizing:border-box }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.5 -apple-system, "Segoe UI", system-ui, sans-serif; }
+  main { max-width:520px; margin:0 auto; padding:28px 20px 60px; text-align:center; }
+  img.cover { width:220px; height:220px; border-radius:16px; box-shadow:0 10px 40px rgba(0,0,0,.5); }
+  h1 { font-size:26px; font-weight:500; margin:22px 0 4px; }
+  .sub { color:var(--dim); margin:0 0 26px; }
+  .btn { display:block; width:100%; padding:16px 18px; margin:12px 0; border-radius:14px; text-decoration:none; font-size:18px; font-weight:600; }
+  .btn.primary { background:var(--gold); color:#1c1a18; }
+  .btn.secondary { background:var(--card); color:var(--ink); border:1px solid #3a352e; }
+  .btn small { display:block; font-weight:400; font-size:14px; opacity:.75; margin-top:2px; }
+  .hide { display:none }
+  h2 { font-size:15px; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); margin:34px 0 6px; font-weight:600; }
+  .feed { background:var(--card); border:1px solid #3a352e; border-radius:12px; padding:12px; font-size:13px; word-break:break-all; color:var(--dim); margin-top:8px; }
+  .feed button { margin-top:8px; background:#3a352e; color:var(--ink); border:0; border-radius:8px; padding:8px 14px; font-size:15px; }
+  p.note { color:var(--dim); font-size:14px; margin-top:34px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="cover" src="cover.jpg" alt="">
+  <h1>Billy Fitzpatrick</h1>
+  <p class="sub">An Oral History, recorded by his son Vaughan · 1993 · 14½ hours in 8 sessions</p>
+
+  <h2>Listen</h2>
+  <a id="apple" class="btn primary" href="podcast://raw.githubusercontent.com/taveanator504/billy-oral-history/main/feed.xml">Open in Apple Podcasts<small>iPhone &amp; iPad — then tap “Follow”</small></a>
+  <a id="pocket" class="btn primary hide" href="pktc://subscribe/raw.githubusercontent.com/taveanator504/billy-oral-history/main/feed.xml">Open in Pocket Casts<small>Android — install Pocket Casts (free) first</small></a>
+  <a class="btn secondary" href="https://drive.google.com/drive/folders/1t7XzCdq0q6OrqayQMWqmkXfrZJKO3c2h?usp=sharing">Audiobook &amp; downloads<small>Google Drive — one audiobook file with 69 chapters, plus MP3s</small></a>
+
+  <h2>Watch</h2>
+  <a class="btn secondary" href="https://youtu.be/4CEQyVxdfnY">YouTube — Part 1<small>Sessions 1–4 · June 21–24, 1993</small></a>
+  <a class="btn secondary" href="https://youtu.be/FrwNB40PtDI">YouTube — Part 2<small>Sessions 5–8 · June 25 &amp; August 7, 1993</small></a>
+
+  <h2>Read</h2>
+  <a class="btn secondary" href="https://drive.google.com/drive/folders/1t7XzCdq0q6OrqayQMWqmkXfrZJKO3c2h?usp=sharing">Summary &amp; full transcript<small>Google Drive — “Summary (start here)” and “Transcript (full)”</small></a>
+
+  <h2>Other podcast apps</h2>
+  <div class="feed">Paste this feed address into Overcast, Castro, AntennaPod, Spotify (“Add by URL”), etc.<br><br><span id="feedurl">https://raw.githubusercontent.com/taveanator504/billy-oral-history/main/feed.xml</span><br><button onclick="navigator.clipboard.writeText(document.getElementById('feedurl').textContent).then(()=>{this.textContent='Copied'})">Copy feed address</button></div>
+
+  <p class="note">Private family recording. Please don’t share these links outside the family.</p>
+</main>
+<script>
+  var ua = navigator.userAgent;
+  if (/Android/i.test(ua)) { document.getElementById('apple').classList.add('hide'); document.getElementById('pocket').classList.remove('hide'); }
+  else if (!/iPhone|iPad|iPod|Macintosh/i.test(ua)) { document.getElementById('pocket').classList.remove('hide'); }
+</script>
+</body>
+</html>
